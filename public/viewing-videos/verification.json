@@ -103,5 +103,27 @@
     "height": 1920,
     "fps": "30/1",
     "mode": "1080p-playback"
+  },
+  "/media/1e5fd5d3-cd76-4b53-8d04-05fe1f356f25.mp4": {
+    "url": "/viewing-videos/1e5fd5d3-cd76-4b53-8d04-05fe1f356f25-watch-v1.mp4",
+    "originalSize": 53448577,
+    "originalSHA256": "9d8d4013b95ccadc9b724347a9d1c4b00ffb82862c0b0cc3eef9eaf84cb1ad26",
+    "size": 23102574,
+    "sha256": "e6bb8bdf934d3f55d6c5d3c311a8cd35d2140525be194dc851f15cef8a510303",
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "mode": "1080p-playback"
+  },
+  "/media/7fb22775-eb41-4334-840f-b84660a2d54a.mp4": {
+    "url": "/viewing-videos/7fb22775-eb41-4334-840f-b84660a2d54a-watch-v1.mp4",
+    "originalSize": 53554006,
+    "originalSHA256": "05c45a39bbad45d38f06b5b9654b8e3bf299909e78f2c8f35be4a261f647d903",
+    "size": 22880608,
+    "sha256": "9a0284e8358c3a4f830711ba68f95868dbe07e23ddfd391058624df487f39a8e",
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "mode": "1080p-playback"
   }
 }
