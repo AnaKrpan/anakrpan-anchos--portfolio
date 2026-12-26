@@ -34,5 +34,18 @@ export function upgradeProjects(doc){
   if(template?.status==='draft'&&!template.videos.some(v=>v.src)&&hasBarkodeVideo){
     template.status='archived';template.retiredEmptyBarkodeTemplate=true;
   }
+  if(!result.silverexDraftPrepared){
+    const existing=result.projects.some(p=>p.id==='silverex'||p.client?.trim().toLowerCase()==='silverex'||p.title?.hr?.trim().toLowerCase()==='silverex'||p.title?.en?.trim().toLowerCase()==='silverex');
+    if(!existing){
+      const holiday=result.projects.find(p=>p.id==='holiday-house-the-view');
+      const after=result.projects.filter(p=>p.id!==holiday?.id&&p.status!=='archived'&&p.order>holiday.order).map(p=>p.order);
+      const order=after.length?(holiday.order+Math.min(...after))/2:holiday.order+1;
+      const silverex=M.emptyProject();
+      Object.assign(silverex,{id:'silverex',client:'Silverex',title:M.pair('Silverex','Silverex'),category:'home',order});
+      silverex.videos=[1,2,3].map(n=>({...M.emptyVideo(),id:'silverex-video-'+n,title:M.pair('Silverex – video '+n+(n===3?' (Silverex tuš)':''),'Silverex – video '+n+(n===3?' (Silverex Shower)':'')),types:['UGC']}));
+      result.projects.push(silverex);
+    }
+    result.silverexDraftPrepared=true;
+  }
   return result;
 }
